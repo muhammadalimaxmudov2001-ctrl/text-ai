@@ -229,3 +229,157 @@
 
 
 
+
+################### TURTLE ##########################
+
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(1)
+
+# for i in range(4):
+#     t.forward(100)
+#     t.right(90)
+    
+# turtle.done()    
+
+
+
+
+
+
+
+
+
+### ranglii ###
+
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(1)
+
+# colors = ["red", "blue", "green", "yellow"]
+
+# for i in range(1000):
+#     t.color(colors[i % 5])
+#     t.forward(1 * 2)
+#     t.right(91)
+
+# turtle.done
+
+
+
+
+#### JUDA GOZAL ####
+
+
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(0)
+
+# colors = ["red", "blue", "green", "yellow"]
+
+# for i in range(1000):
+#     t.color(colors[i % 4])
+#     t.forward(i * 2)
+#     t.right(91)
+
+
+# turtle.done()
+
+
+
+
+
+
+
+
+
+#### Bowqacha go'zal
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(0)
+
+# colors = ["red", "blue", "green", "yellow", "purple"]
+
+# for i in range(36):
+#     t.color(colors[i % 5])
+#     t.circle(200)
+#     t.right(10)
+
+
+# turtle.done()
+
+
+
+
+
+
+
+
+
+
+##### BAYROQLAR #####
+
+
+# import turtle
+
+# screen = turtle.Screen()
+
+# screen.bgcolor("red")
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(0)
+# t.pensize(3)
+# t.color("orange", "gold")
+
+# t.penup()
+# t.goto(31, 50)
+# t.begin_fill()
+
+# for point in range(5):
+#     t.forward(100)
+#     t.right(144)
+#     t.forward(100)
+#     t.left(72)
+# t.end_fill()
+
+# t.penup()
+# t.goto(0, -170)
+# t.color("White")
+# t.write("Vietnam", align="center", font=("Arial", 26, "bold"))
+# t.hideturtle()
+# turtle.done()    
+
+
+
+
+
+
+
+
+
+
+
+
